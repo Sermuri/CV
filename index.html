@@ -1,0 +1,334 @@
+export default function SergioMurilloLanding() {
+  const certifications = [
+    {
+      title: "AI Fluency for Educators",
+      issuer: "Anthropic",
+      year: "2026",
+      note: "Formación en alfabetización aplicada a IA, adopción y uso estratégico.",
+    },
+    {
+      title: "MCP: Automation in Production",
+      issuer: "Hugging Face",
+      year: "2026",
+      note: "Automatización en producción con MCP y flujos orientados a agentes.",
+    },
+    {
+      title: "Fundamentals of MCP",
+      issuer: "Hugging Face",
+      year: "2026",
+      note: "Fundamentos del Model Context Protocol e integración práctica.",
+    },
+    {
+      title: "IA Hero PRO",
+      issuer: "Learning Heroes",
+      year: "2025",
+      note: "Formación avanzada en inteligencia artificial, automatización y agentes.",
+    },
+  ];
+
+  const skills = [
+    "Node.js",
+    "React",
+    "TypeScript",
+    "Python",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "DevSecOps",
+    "OWASP",
+    "RAG",
+    "Agentes IA",
+    "APIs",
+    "PostgreSQL",
+    "Automatización",
+    "LLMs",
+  ];
+
+  const experience = [
+    {
+      role: "CEO & Consultor Principal",
+      company: "Inteliautomake",
+      period: "2023 — Actualidad",
+      description:
+        "Diseño e implementación de agentes inteligentes, automatización empresarial, APIs seguras, soluciones cloud y experiencias conversacionales con IA para empresas.",
+    },
+    {
+      role: "Jefe de División Técnica",
+      company: "Universidad Nacional de Mar del Plata",
+      period: "1998 — Actualidad",
+      description:
+        "Operación de infraestructura informática, redes, servidores, soporte técnico, modernización tecnológica y automatización aplicada a entornos críticos.",
+    },
+    {
+      role: "Supervisor Técnico",
+      company: "Telefónica",
+      period: "2000 — 2006",
+      description:
+        "Supervisión de sistemas de monitoreo, seguridad, conectividad, biometría y despliegues técnicos de alta responsabilidad.",
+    },
+    {
+      role: "Encargado de Informática e IT",
+      company: "FRISAC Argentina",
+      period: "2006 — 2010",
+      description:
+        "Administración de infraestructura IT, redes, servidores, seguridad, compras técnicas y soporte integral de planta.",
+    },
+  ];
+
+  const projects = [
+    {
+      title: "Agentes IA para empresas",
+      text: "Asistentes inteligentes conectados a CRMs, bases de datos, mensajería, voz y flujos de automatización.",
+    },
+    {
+      title: "Automatización de procesos",
+      text: "Diseño de workflows para reducir carga operativa, acelerar tiempos de respuesta y generar trazabilidad.",
+    },
+    {
+      title: "IA conversacional y voz",
+      text: "Experiencias con agentes de voz y chat que demuestran capacidades reales de producto e integración.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-100">
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute left-[-10%] top-[-5%] h-72 w-72 rounded-full bg-blue-500/20 blur-3xl" />
+        <div className="absolute right-[-5%] top-[15%] h-80 w-80 rounded-full bg-violet-500/20 blur-3xl" />
+        <div className="absolute bottom-[-10%] left-[25%] h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl" />
+      </div>
+
+      <main className="relative mx-auto max-w-7xl px-6 py-8 md:px-10 lg:px-12">
+        <header className="mb-10 flex flex-col gap-6 rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="mb-3 inline-flex rounded-full border border-blue-400/30 bg-blue-400/10 px-3 py-1 text-xs font-medium tracking-wide text-blue-200">
+              CV interactivo · IA · Automatización · Cloud
+            </p>
+            <h1 className="text-4xl font-bold tracking-tight text-white md:text-5xl">
+              Sergio Enrique Murillo
+            </h1>
+            <p className="mt-3 max-w-3xl text-lg text-slate-300">
+              Especialista Senior en Inteligencia Artificial, Automatización y Desarrollo.
+            </p>
+          </div>
+
+          <div className="grid gap-2 text-sm text-slate-300 md:text-right">
+            <span>Mar del Plata, Buenos Aires, Argentina</span>
+            <a className="transition hover:text-white" href="mailto:sermuri@gmail.com">
+              sermuri@gmail.com
+            </a>
+            <a className="transition hover:text-white" href="tel:+5492234540465">
+              +54 9 223 454-0465
+            </a>
+          </div>
+        </header>
+
+        <section className="grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-stretch">
+          <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 p-8 shadow-2xl shadow-blue-950/20">
+            <p className="mb-4 text-sm uppercase tracking-[0.25em] text-blue-300">
+              Perfil profesional
+            </p>
+            <h2 className="max-w-4xl text-3xl font-semibold leading-tight text-white md:text-5xl">
+              Tecnología real, automatización real y una demostración en vivo de lo que sé construir.
+            </h2>
+            <p className="mt-6 max-w-3xl text-base leading-7 text-slate-300 md:text-lg">
+              Consultor y desarrollador con más de 26 años de experiencia en IT, especializado en inteligencia artificial,
+              automatización y soluciones de ciberseguridad. Diseño APIs seguras, microservicios, agentes de IA,
+              integraciones cloud y arquitecturas escalables con foco en impacto real.
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href="#demo"
+                className="rounded-2xl bg-blue-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-400"
+              >
+                Hablar con mi agente
+              </a>
+              <a
+                href="#experiencia"
+                className="rounded-2xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              >
+                Ver experiencia
+              </a>
+            </div>
+          </div>
+
+          <div
+            id="demo"
+            className="rounded-[2rem] border border-blue-400/20 bg-blue-500/10 p-6 shadow-xl shadow-blue-950/20"
+          >
+            <div className="mb-4 flex items-center justify-between">
+              <p className="text-sm uppercase tracking-[0.25em] text-blue-200">Demo interactiva</p>
+              <span className="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs text-emerald-200">
+                En vivo
+              </span>
+            </div>
+            <h3 className="text-2xl font-semibold text-white">Tu mejor diferencial no se cuenta. Se prueba.</h3>
+            <p className="mt-4 text-sm leading-7 text-slate-200">
+              Aquí irá tu agente de voz o un botón directo a la demo. El reclutador podrá interactuar con una muestra real
+              de tus capacidades en IA, automatización, integraciones y experiencias conversacionales.
+            </p>
+
+            <div className="mt-6 rounded-3xl border border-dashed border-blue-300/30 bg-slate-950/40 p-5 text-center">
+              <div className="mx-auto mb-4 flex h-28 w-28 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-xs text-slate-400">
+                Espacio QR
+              </div>
+              <p className="text-sm font-medium text-white">Escanea o haz clic para hablar con mi agente</p>
+              <p className="mt-2 text-xs text-slate-400">Aquí irá tu enlace corto o embed del agente de voz</p>
+              <div className="mt-4 rounded-2xl bg-white/5 px-4 py-3 text-sm text-blue-200">
+                demo.inteliautomake.com
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="mt-10 grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur">
+            <p className="mb-4 text-sm uppercase tracking-[0.25em] text-violet-200">Sobre mí</p>
+            <p className="text-base leading-8 text-slate-300">
+              Lidero proyectos que conectan inteligencia artificial, automatización de procesos, seguridad, cloud y
+              producto. Mi enfoque combina experiencia técnica profunda, visión estratégica, adopción tecnológica y
+              capacidad real de ejecución en entornos empresariales.
+            </p>
+          </div>
+
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur">
+            <p className="mb-4 text-sm uppercase tracking-[0.25em] text-violet-200">Stack y capacidades</p>
+            <div className="flex flex-wrap gap-3">
+              {skills.map((skill) => (
+                <span
+                  key={skill}
+                  className="rounded-full border border-white/10 bg-slate-900/70 px-4 py-2 text-sm text-slate-200"
+                >
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="experiencia" className="mt-10 rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur">
+          <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-sm uppercase tracking-[0.25em] text-cyan-200">Experiencia</p>
+              <h2 className="mt-2 text-3xl font-semibold text-white">Trayectoria profesional</h2>
+            </div>
+            <p className="max-w-2xl text-sm leading-7 text-slate-400">
+              Más de dos décadas construyendo, manteniendo e impulsando soluciones técnicas, y en los últimos años,
+              especializado en IA, automatización y arquitecturas inteligentes.
+            </p>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-2">
+            {experience.map((item) => (
+              <article key={item.company + item.role} className="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <h3 className="text-xl font-semibold text-white">{item.role}</h3>
+                    <p className="mt-1 text-blue-200">{item.company}</p>
+                  </div>
+                  <span className="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-300">{item.period}</span>
+                </div>
+                <p className="mt-4 text-sm leading-7 text-slate-300">{item.description}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-10 grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur">
+            <p className="mb-4 text-sm uppercase tracking-[0.25em] text-emerald-200">Formación</p>
+            <div className="space-y-5">
+              <div className="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+                <h3 className="text-lg font-semibold text-white">Formación Avanzada en IA y Automatización</h3>
+                <p className="mt-1 text-sm text-emerald-200">IA Hero PRO · Learning Heroes · 2025</p>
+                <p className="mt-3 text-sm leading-7 text-slate-300">
+                  Formación avanzada en agentes virtuales, IA generativa, automatización, modelos, fine tuning y uso de
+                  herramientas modernas de inteligencia artificial.
+                </p>
+              </div>
+              <div className="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+                <h3 className="text-lg font-semibold text-white">Ingeniería Electrónica</h3>
+                <p className="mt-1 text-sm text-emerald-200">Universidad Nacional de Mar del Plata</p>
+                <p className="mt-3 text-sm leading-7 text-slate-300">Cursada hasta cuarto año, con fuerte base técnica y pensamiento sistémico.</p>
+              </div>
+              <div className="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+                <h3 className="text-lg font-semibold text-white">Técnico Electromecánico</h3>
+                <p className="mt-1 text-sm text-emerald-200">ENET 1 Ing. Felipe Senillosa · Tandil</p>
+                <p className="mt-3 text-sm leading-7 text-slate-300">Base técnica integral en electricidad, mecánica, diseño y construcción.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur">
+            <p className="mb-4 text-sm uppercase tracking-[0.25em] text-emerald-200">Certificaciones destacadas</p>
+            <div className="space-y-4">
+              {certifications.map((item) => (
+                <article key={item.title} className="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+                  <div className="flex items-start justify-between gap-4">
+                    <div>
+                      <h3 className="text-base font-semibold text-white">{item.title}</h3>
+                      <p className="mt-1 text-sm text-emerald-200">{item.issuer}</p>
+                    </div>
+                    <span className="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-300">{item.year}</span>
+                  </div>
+                  <p className="mt-3 text-sm leading-7 text-slate-300">{item.note}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="mt-10 rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur">
+          <div className="mb-8">
+            <p className="text-sm uppercase tracking-[0.25em] text-pink-200">Proyectos y enfoque</p>
+            <h2 className="mt-2 text-3xl font-semibold text-white">Cómo traduzco tecnología en valor</h2>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {projects.map((project) => (
+              <article key={project.title} className="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+                <h3 className="text-lg font-semibold text-white">{project.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-300">{project.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-10 grid gap-8 lg:grid-cols-[1fr_0.9fr]">
+          <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-blue-500/10 to-violet-500/10 p-7">
+            <p className="text-sm uppercase tracking-[0.25em] text-blue-200">Contacto</p>
+            <h2 className="mt-3 text-3xl font-semibold text-white">¿Quieres ver capacidades reales? Hablemos.</h2>
+            <p className="mt-4 max-w-2xl text-base leading-8 text-slate-300">
+              Esta landing puede conectarse con tu agente de voz, WhatsApp, Calendly, LinkedIn o email. También puede
+              mostrar certificados visuales, demos de proyectos y casos de uso concretos.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href="mailto:sermuri@gmail.com" className="rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200">
+                Enviar email
+              </a>
+              <a href="#" className="rounded-2xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
+                LinkedIn
+              </a>
+              <a href="#demo" className="rounded-2xl border border-blue-400/30 bg-blue-400/10 px-5 py-3 text-sm font-semibold text-blue-100 transition hover:bg-blue-400/20">
+                Abrir demo IA
+              </a>
+            </div>
+          </div>
+
+          <div className="rounded-[2rem] border border-white/10 bg-slate-900/70 p-7">
+            <p className="text-sm uppercase tracking-[0.25em] text-slate-400">Elementos que luego podemos agregar</p>
+            <ul className="mt-4 space-y-4 text-sm leading-7 text-slate-300">
+              <li>• Logos e imágenes de certificaciones reales.</li>
+              <li>• Miniaturas o tarjetas visuales de Anthropic, Hugging Face y Learning Heroes.</li>
+              <li>• Imagen profesional tuya o retrato tecnológico.</li>
+              <li>• Embed funcional de agente de voz o chat.</li>
+              <li>• Botón a Calendly, LinkedIn, GitHub o portafolio.</li>
+              <li>• Casos de éxito, videos cortos o demos interactivas.</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
